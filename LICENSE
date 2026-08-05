@@ -1,54 +1,21 @@
-Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License
+MIT License
 
-Copyright (c) 2024-2026 Sebastian Andres Cajas Ordonez and contributors
+Copyright (c) 2026 Sebastian Andres Cajas Ordonez
 
-This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-You are free to:
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-* Share - copy and redistribute the material in any medium or format
-* Adapt - remix, transform, and build upon the material
-
-Under the following terms:
-
-* Attribution - You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
-
-* NonCommercial - You may not use the material for commercial purposes.
-
-* ShareAlike - If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
-
-* No additional restrictions - You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
-
-Notices:
-
-You do not have to comply with the license for elements of the material in the public domain or where your use is permitted by an applicable exception or limitation.
-
-No warranties are given. The license may not give you all of the permissions necessary for your intended use. For example, other rights such as publicity, privacy, or moral rights may limit how you use the material.
-
-For the full license text, see: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
-
----
-
-If you use this software in your research, please cite:
-
-@article{cajas2026beyond,
-  title={Beyond overconfidence: Embedding curiosity and humility for ethical medical AI},
-  author={Cajas Ordóñez, Sebastián Andrés and Castro, Rowell and Celi, Leo Anthony and Delos Reyes, Roben and Engelmann, Justin and Ercole, Ari and Hilel, Almog and Kalla, Mahima and Kinyera, Leo and Lange, Maximin and others},
-  journal={PLOS Digital Health},
-  volume={5},
-  number={1},
-  pages={e0001013},
-  year={2026},
-  publisher={Public Library of Science San Francisco, CA USA}
-}
-
-@article{ordonez2025humility,
-  title={Humility and curiosity in human--AI systems for health care},
-  author={Ordoñez, Sebastián Andrés Cajas and Lange, Maximin and Lunde, Torleif Markussen and Meni, Mackenzie J and Premo, Anna E},
-  journal={The Lancet},
-  volume={406},
-  number={10505},
-  pages={804--805},
-  year={2025},
-  publisher={Elsevier}
-}
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
